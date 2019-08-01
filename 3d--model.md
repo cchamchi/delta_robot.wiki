@@ -15,3 +15,7 @@ https://www.thingiverse.com/thing:3489886
 그래 이거다
 
 https://www.thingiverse.com/thing:1249297
+
+요건 자세한 조립법
+
+https://www.instructables.com/id/EEZYbotDELTA-3Dprinted-Robot/
