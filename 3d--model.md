@@ -7,3 +7,7 @@ https://www.thingiverse.com/thing:1376551
 제일 괜찬은건데... 공개된게 없네
 
 https://www.youtube.com/watch?v=zqMuBLVzJo8
+
+요건 3D 프린터를 만들었네..정교해 보임
+
+https://www.thingiverse.com/thing:3489886
